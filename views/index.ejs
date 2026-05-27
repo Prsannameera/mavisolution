@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MaViSolution | Engineering High-Performance Platforms</title>
+  <meta name="description" content="Next-generation Site Reliability Engineering, DevOps automation, and Cloud infrastructure management."/>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+
+<%- include('partials/nav') %>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-particles" id="particles"></div>
+  <div class="hero-content">
+    <div class="hero-badge">Next-Generation Platform Engineering</div>
+    <h1 class="hero-title">
+      Engineering<br/>
+      <span class="highlight">High-Performance</span><br/>
+      Platforms
+    </h1>
+    <p class="hero-subtitle">
+      We architect, automate, and operate cloud-native infrastructure at scale — delivering
+      reliability, velocity, and observability for the most demanding platforms.
+    </p>
+    <div class="hero-actions">
+      <a href="/signup" class="btn btn-primary">Get Started →</a>
+      <a href="#services" class="btn btn-outline">Explore Services</a>
+    </div>
+    <div class="hero-metrics">
+      <div class="metric">
+        <span class="metric-value">99.99%</span>
+        <span class="metric-label">Uptime SLA</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value">10x</span>
+        <span class="metric-label">Deploy Velocity</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value">< 30s</span>
+        <span class="metric-label">MTTR Target</span>
+      </div>
+      <div class="metric">
+        <span class="metric-value">200+</span>
+        <span class="metric-label">Deployments / Mo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-container">
+    <div class="services-header">
+      <span class="section-tag">// What We Do</span>
+      <h2 class="section-title">Core <span>Engineering</span> Services</h2>
+      <p class="section-desc">
+        End-to-end platform engineering capabilities designed to accelerate your development
+        lifecycle and ensure system resilience at every layer.
+      </p>
+    </div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">🔧</div>
+        <h3>Site Reliability Engineering</h3>
+        <p>Building and maintaining highly available, scalable systems. We define SLOs, implement error budgets, and engineer the runbooks that keep your platform running.</p>
+        <div class="service-tags">
+          <span class="tag">SLOs/SLAs</span>
+          <span class="tag">Error Budgets</span>
+          <span class="tag">Incident Mgmt</span>
+          <span class="tag">Runbooks</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">⚙️</div>
+        <h3>DevOps Automation</h3>
+        <p>Streamlining software delivery with fully automated CI/CD pipelines, infrastructure-as-code, and GitOps workflows that eliminate toil and accelerate releases.</p>
+        <div class="service-tags">
+          <span class="tag">CI/CD</span>
+          <span class="tag">GitOps</span>
+          <span class="tag">IaC</span>
+          <span class="tag">Pipeline Design</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">☁️</div>
+        <h3>Cloud Infrastructure</h3>
+        <p>Architecting multi-cloud and hybrid environments on AWS, GCP, and Azure. We design for cost-efficiency, security, and horizontal scalability from day one.</p>
+        <div class="service-tags">
+          <span class="tag">AWS</span>
+          <span class="tag">GCP</span>
+          <span class="tag">Azure</span>
+          <span class="tag">Multi-Cloud</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">📊</div>
+        <h3>Observability & Monitoring</h3>
+        <p>Full-stack observability with metrics, traces, and logs. We implement best-in-class monitoring stacks so your team sees problems before users do.</p>
+        <div class="service-tags">
+          <span class="tag">Prometheus</span>
+          <span class="tag">Grafana</span>
+          <span class="tag">OpenTelemetry</span>
+          <span class="tag">PagerDuty</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🐳</div>
+        <h3>Container Orchestration</h3>
+        <p>Designing production-grade Kubernetes environments with advanced scheduling, autoscaling, and security policies for containerised microservices.</p>
+        <div class="service-tags">
+          <span class="tag">Kubernetes</span>
+          <span class="tag">Helm</span>
+          <span class="tag">Docker</span>
+          <span class="tag">Istio</span>
+        </div>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">🔒</div>
+        <h3>Security & Compliance</h3>
+        <p>Embedding security into every layer of the platform. From secrets management to policy-as-code, we ensure your infrastructure is hardened and audit-ready.</p>
+        <div class="service-tags">
+          <span class="tag">Vault</span>
+          <span class="tag">OPA</span>
+          <span class="tag">RBAC</span>
+          <span class="tag">SOC2</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT / STATS -->
+<section id="about">
+  <div class="section-container">
+    <div class="about-grid">
+      <div class="about-text">
+        <span class="section-tag">// About MaViSolution</span>
+        <h2 class="section-title">Built by Engineers,<br/><span>For Engineers</span></h2>
+        <p class="section-desc">
+          MaViSolution was founded by a team of seasoned SREs and platform engineers who lived
+          through the pain of unreliable systems, slow deploys, and firefighting at 3am. We
+          build the platforms that let your engineers ship with confidence.
+        </p>
+        <br/>
+        <div class="about-list">
+          <div class="about-list-item">
+            <div class="about-check">✓</div>
+            <p>Zero-downtime deployments with progressive delivery and automated rollback strategies</p>
+          </div>
+          <div class="about-list-item">
+            <div class="about-check">✓</div>
+            <p>Platform engineering that scales from startups to enterprise-grade workloads</p>
+          </div>
+          <div class="about-list-item">
+            <div class="about-check">✓</div>
+            <p>Dedicated on-call support and post-incident analysis with actionable remediation</p>
+          </div>
+          <div class="about-list-item">
+            <div class="about-check">✓</div>
+            <p>Cost optimisation reviews that typically reduce cloud spend by 25–40%</p>
+          </div>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="stat-number">150+</span>
+          <p class="stat-desc">Production Platforms Engineered</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">8yr</span>
+          <p class="stat-desc">Deep Industry Experience</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">40%</span>
+          <p class="stat-desc">Average Cloud Cost Reduction</p>
+        </div>
+        <div class="stat-box">
+          <span class="stat-number">24/7</span>
+          <p class="stat-desc">On-Call Operational Support</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGIES -->
+<section id="tech">
+  <div class="section-container">
+    <div class="tech-header">
+      <span class="section-tag">// Tech Stack</span>
+      <h2 class="section-title">Tools We <span>Master</span></h2>
+      <p class="section-desc" style="margin:0 auto;">
+        We work with the best-in-class tooling across every layer of the modern platform engineering stack.
+      </p>
+    </div>
+    <div class="tech-categories">
+      <div class="tech-category">
+        <h4>Cloud Platforms</h4>
+        <div class="tech-pills">
+          <span class="tech-pill">AWS</span>
+          <span class="tech-pill">Google Cloud</span>
+          <span class="tech-pill">Microsoft Azure</span>
+          <span class="tech-pill">Cloudflare</span>
+          <span class="tech-pill">DigitalOcean</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h4>Containers & Orchestration</h4>
+        <div class="tech-pills">
+          <span class="tech-pill">Kubernetes</span>
+          <span class="tech-pill">Docker</span>
+          <span class="tech-pill">Helm</span>
+          <span class="tech-pill">Istio</span>
+          <span class="tech-pill">ArgoCD</span>
+          <span class="tech-pill">Flux</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h4>Infrastructure as Code</h4>
+        <div class="tech-pills">
+          <span class="tech-pill">Terraform</span>
+          <span class="tech-pill">Pulumi</span>
+          <span class="tech-pill">Ansible</span>
+          <span class="tech-pill">Crossplane</span>
+          <span class="tech-pill">CloudFormation</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h4>CI/CD & Automation</h4>
+        <div class="tech-pills">
+          <span class="tech-pill">GitHub Actions</span>
+          <span class="tech-pill">GitLab CI</span>
+          <span class="tech-pill">Jenkins</span>
+          <span class="tech-pill">Tekton</span>
+          <span class="tech-pill">CircleCI</span>
+          <span class="tech-pill">Spinnaker</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h4>Observability</h4>
+        <div class="tech-pills">
+          <span class="tech-pill">Prometheus</span>
+          <span class="tech-pill">Grafana</span>
+          <span class="tech-pill">Datadog</span>
+          <span class="tech-pill">OpenTelemetry</span>
+          <span class="tech-pill">Jaeger</span>
+          <span class="tech-pill">ELK Stack</span>
+          <span class="tech-pill">Loki</span>
+        </div>
+      </div>
+      <div class="tech-category">
+        <h4>Security</h4>
+        <div class="tech-pills">
+          <span class="tech-pill">Vault</span>
+          <span class="tech-pill">Falco</span>
+          <span class="tech-pill">OPA / Gatekeeper</span>
+          <span class="tech-pill">Trivy</span>
+          <span class="tech-pill">Snyk</span>
+          <span class="tech-pill">cert-manager</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div>
+          <span class="section-tag">// Get In Touch</span>
+          <h2 class="section-title">Let's Build<br/><span>Together</span></h2>
+          <p class="section-desc">
+            Ready to take your platform to the next level? Reach out and one of our
+            engineers will get back to you within one business day.
+          </p>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">📧</div>
+          <div class="contact-text">
+            <span>Email</span>
+            <a href="mailto:hello@mavisolution.com">hello@mavisolution.com</a>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🌐</div>
+          <div class="contact-text">
+            <span>Website</span>
+            <p>www.mavisolution.com</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-icon">🕐</div>
+          <div class="contact-text">
+            <span>Response Time</span>
+            <p>Within 1 business day</p>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form" action="#contact" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="c_name">Full Name</label>
+            <input type="text" id="c_name" name="name" placeholder="Jane Smith" required/>
+          </div>
+          <div class="form-group">
+            <label for="c_email">Email Address</label>
+            <input type="email" id="c_email" name="email" placeholder="jane@company.com" required/>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="c_subject">Subject</label>
+          <input type="text" id="c_subject" name="subject" placeholder="Platform engineering consultation"/>
+        </div>
+        <div class="form-group">
+          <label for="c_message">Message</label>
+          <textarea id="c_message" name="message" placeholder="Tell us about your infrastructure challenges..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="/" style="font-family:var(--font-display);font-size:1.4rem;font-weight:700;color:var(--text-primary);">
+          <span style="color:var(--accent-cyan);">MaVi</span>Solution
+        </a>
+        <p>Engineering high-performance platforms for teams that demand reliability, velocity, and scale. Built by SREs, for engineers.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Site Reliability</a></li>
+          <li><a href="#services">DevOps Automation</a></li>
+          <li><a href="#services">Cloud Infrastructure</a></li>
+          <li><a href="#services">Observability</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#tech">Technologies</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="/signup">Get Started</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="/login">Login</a></li>
+          <li><a href="/signup">Create Account</a></li>
+          <li><a href="/dashboard">Dashboard</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 MaViSolution. All rights reserved.</p>
+      <p>Engineered with precision.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="/js/main.js"></script>
+</body>
+</html>

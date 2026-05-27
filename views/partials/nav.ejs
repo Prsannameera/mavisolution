@@ -1,0 +1,23 @@
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <a href="/" class="nav-brand">
+      <span class="brand-mavi">MaVi</span><span class="brand-solution">Solution</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="/#services">Services</a></li>
+      <li><a href="/#about">About</a></li>
+      <li><a href="/#tech">Technologies</a></li>
+      <li><a href="/#contact">Contact</a></li>
+      <% if (user) { %>
+        <li><a href="/dashboard" class="nav-btn nav-btn-outline">Dashboard</a></li>
+        <li><a href="/logout" class="nav-btn nav-btn-primary">Logout</a></li>
+      <% } else { %>
+        <li><a href="/login" class="nav-btn nav-btn-outline">Login</a></li>
+        <li><a href="/signup" class="nav-btn nav-btn-primary">Get Started</a></li>
+      <% } %>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>

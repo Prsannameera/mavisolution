@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Account | MaViSolution</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="dashboard-header">
+    <div>
+        <h2>MaVi<span>Solution</span></h2>
+        <p>My Account Dashboard</p>
+    </div>
+
+    <div class="user-box">
+        <p>Welcome, <b><%= user.name %></b></p>
+        <a href="/logout">
+            <button>Logout</button>
+        </a>
+    </div>
+</div>
+
+<div class="dashboard-container">
+
+    <div class="dashboard-card">
+        <h2>My Account</h2>
+        <p><b>Name:</b> <%= user.name %></p>
+        <p><b>Email:</b> <%= user.email %></p>
+    </div>
+
+    <div class="dashboard-card" style="margin-top:30px;">
+        <h2>CRUD Operations</h2>
+
+        <form action="/addEmployee" method="POST" class="form-row">
+            <input name="name" placeholder="Employee Name" required>
+            <input name="role" placeholder="Employee Role" required>
+            <button type="submit">Add</button>
+        </form>
+    </div>
+
+    <h2 class="table-title">Stored Records</h2>
+
+    <% if(employees.length === 0){ %>
+        <p>No records found</p>
+    <% } %>
+
+    <% employees.forEach(function(emp){ %>
+
+        <div class="employee-card">
+            <div>
+                <h3><%= emp.name %></h3>
+                <p><%= emp.role %></p>
+            </div>
+
+            <a href="/deleteEmployee/<%= emp.id %>">
+                <button class="delete-btn">Delete</button>
+            </a>
+        </div>
+
+    <% }) %>
+
+</div>
+
+</body>
+</html>
